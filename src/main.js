@@ -1,8 +1,7 @@
 import { chromium } from "playwright";
+import Login from "./process/login.js";
 
 const browser = await chromium.launch();
 const page = await browser.newPage();
-await page.goto('https://playwright.dev/');
-//await page.pdf({ path: 'page.pdf', format: 'A4' });
-await page.screenshot({ path: `example.png` });
+await Login(page);
 await browser.close();
