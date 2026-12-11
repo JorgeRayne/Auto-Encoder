@@ -1,0 +1,40 @@
+Employee 6,MACANTAN JOHN, unable to select.
+Employee 13,PERALTA JOHN PAUL, unable to select.
+Employee 16,DELA PEÑA LEAN, unable to select.
+Employee 103,MONTANO RONALD, unable to select.
+Employee 109,SABIDO RODEL, unable to select.
+Employee 116,ENABORE NIÑO, unable to select.
+Employee 126,MONTAÑO ROMMEL, unable to select.
+Employee 136,GUERRERO CARLO, unable to select.
+Employee 154,VELASQUEZ ROEL, unable to select.
+Employee 266,REYES REY, unable to select.
+Employee 272,MINA JAYSON, unable to select.
+Employee 299,ROCO FERNANDO, unable to select.
+Employee 318,ORBITA JOHN, unable to select.
+Employee 335,RAMOS REYNALDO, unable to select.
+Employee 357,CRUZ JONATHAN, unable to select.
+Employee 453,FRANCISCO GILBERT, unable to select.
+Employee 466,NAVARRO JOSE, unable to select.
+Employee 504,CRISTOBAL ROBERT, unable to select.
+Employee 572,GELERA VINCENT, unable to select.
+Employee 584,REYES DENNIS, unable to select.
+Employee 593,FRANCISCO JOHN, unable to select.
+Employee 596,FRANCISCO ROBERT, unable to select.
+Employee 598,JUNIO KENNETH, unable to select.
+Employee 640,VILLAS ALFREDO, unable to select.
+Employee 794,HERNANDEZ JOHN, unable to select.
+Employee 864,BOHOL BERNARD, unable to select.
+Employee 868,GARCIA MEL, unable to select.
+Employee 889,MORENO MICHAEL, unable to select.
+Employee 890,DELOS SANTOS MICHAEL, unable to select.
+Employee 913,AVECILLA JOEL, unable to select.
+Employee 914,CABALLERO JUN JUN, unable to select.
+Employee 920,ALCALA FRANKLIN, unable to select.
+Employee 936,ABRERA JR, unable to select.
+Employee 953,DASCO C JAY, unable to select.
+Employee 1018,BAS ROBERT, unable to select.
+Employee 1056,CARPIO ROWEL, unable to select.
+Employee 1074,DELA PEÑA ROGEL, unable to select.
+Employee 1116,LEONARDO FIDEL, unable to select.
+Employee 1161,BAUTISTA JOSE, unable to select.
+Employee 1184,MERCENE ELMER, unable to select.
